@@ -1,12 +1,5 @@
-
-<!DOCTYPE html>
-<html lang="it">
-<head>
-    <meta charset="UTF-8">
-    <title>howtoitaliano</title>
-</head>
-<body>
-    <h1>Benvenuti su howtoitaliano!</h1>
-    <p>Il nostro progetto sta prendendo forma.</p>
-</body>
-</html>
+---
+layout: default
+title: Home
+---
+<section class="hero"><div><span class="eyebrow">IMPARARE · INSEGNARE · CONDIVIDERE</span><h1>L’italiano,<br>una parola <em>alla volta.</em></h1><p>Materiali, idee e attività per chi impara l’italiano e per chi lo insegna.</p><a class="button" href="{{ '/risorse/' | relative_url }}">Esplora le risorse →</a> <a class="secondary" href="{{ '/docenti/' | relative_url }}">Spazio docenti</a></div><div class="heroart" aria-hidden="true"><div class="paper p1">Ciao!<small>ITALIANO L2</small></div><div class="paper p2">Aa<br><small>parole</small></div><div class="paper p3">✳<small>scopri</small></div></div></section><section class="section"><span class="eyebrow">SCEGLI IL TUO PERCORSO</span><h2>Da dove iniziamo?</h2><div class="tiles"><a class="tile mint" href="{{ '/risorse/?categoria=Lessico' | relative_url }}"><b>01</b><h3>Lessico</h3><p>Parole per la vita di tutti i giorni.</p></a><a class="tile peach" href="{{ '/risorse/?categoria=Grammatica' | relative_url }}"><b>02</b><h3>Grammatica</h3><p>Regole, esempi e pratica.</p></a><a class="tile yellow" href="{{ '/risorse/?categoria=Lingua%20dello%20studio' | relative_url }}"><b>03</b><h3>Lingua dello studio</h3><p>Imparare attraverso l’italiano.</p></a><a class="tile lilac" href="{{ '/interattivo/' | relative_url }}"><b>04</b><h3>Attività digitali</h3><p>Giocare con la lingua.</p></a></div></section><section class="section"><div class="sectiontop"><h2>Risorse in evidenza</h2><a href="{{ '/risorse/' | relative_url }}">Vedi tutte →</a></div><div class="cards">{% for item in site.risorse limit: 3 %}{% include resource-card.html item=item %}{% endfor %}</div></section><section class="section"><h2>Dal blog</h2>{% for post in site.posts limit: 3 %}<a class="postrow" href="{{ post.url | relative_url }}"><strong>{{ post.title }}</strong><span>Leggi →</span></a>{% endfor %}</section>

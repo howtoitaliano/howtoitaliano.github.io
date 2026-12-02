@@ -1,0 +1,6 @@
+---
+layout: page
+title: Contatti
+description: Idee, domande e collaborazioni.
+---
+<p>Per informazioni sui materiali o proposte di collaborazione:</p>{% if site.email != '' %}<p><a class="button" href="mailto:{{ site.email | escape }}">Scrivi un’email</a></p>{% else %}<p>I recapiti saranno pubblicati prossimamente.</p>{% endif %}{% if site.instagram != '' %}<p><a href="{{ site.instagram | escape }}">Seguici su Instagram</a></p>{% endif %}{% if site.facebook != '' %}<p><a href="{{ site.facebook | escape }}">Seguici su Facebook</a></p>{% endif %}

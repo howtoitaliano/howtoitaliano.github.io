@@ -1,0 +1,6 @@
+---
+layout: page
+title: Il blog
+description: Idee, riflessioni e percorsi per l’italiano L2.
+---
+{% for post in site.posts %}<article class="postrow"><div><h2><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h2><p>{{ post.excerpt | strip_html | truncate: 180 }}</p></div><a href="{{ post.url | relative_url }}">Leggi →</a></article>{% endfor %}

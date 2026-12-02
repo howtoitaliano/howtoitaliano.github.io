@@ -1,0 +1,5 @@
+---
+layout: default
+title: Risorse didattiche
+---
+<section class="pagehead"><span class="eyebrow">LA BIBLIOTECA DIGITALE</span><h1>Risorse didattiche</h1><p>Trova il materiale adatto al tuo percorso.</p></section><div class="filters"><label>Cerca<input id="search" type="search" placeholder="Es. Natale, verbi, A1…"></label><label>Livello<select id="level"><option value="">Tutti</option>{% assign levels = 'Pre-A1,A1,A2,B1,B2,C1,C2' | split: ',' %}{% for l in levels %}<option>{{ l }}</option>{% endfor %}</select></label><label>Categoria<select id="category"><option value="">Tutte</option>{% assign categories = site.risorse | map: 'category' | uniq | sort %}{% for c in categories %}<option>{{ c }}</option>{% endfor %}</select></label><button id="reset">Azzera</button></div><p id="count" role="status"></p><div class="cards" id="catalog">{% for item in site.risorse %}{% include resource-card.html item=item %}{% endfor %}</div><p id="empty" hidden>Nessuna risorsa corrispondente. Prova a cambiare i filtri.</p>

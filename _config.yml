@@ -1,0 +1,15 @@
+title: howtoitaliano
+description: Italiano L2, risorse e idee per imparare e insegnare.
+lang: it
+baseurl: ''
+url: ''
+markdown: kramdown
+collections:
+  risorse:
+    output: true
+    permalink: /risorse/:name/
+permalink: /blog/:title/
+email: ''
+instagram: ''
+facebook: ''
+exclude: [README.md, Gemfile, Gemfile.lock]
